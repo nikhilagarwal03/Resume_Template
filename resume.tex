@@ -1,0 +1,252 @@
+%-------------------------
+% Resume in Latex
+% Author : [Nikhil Agarwal]
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape [YOUR NAME]} \\ \vspace{1pt}
+    [City, State, Country] \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ [PHONE NUMBER] ~ 
+    \href{mailto:[EMAIL]}{\raisebox{-0.2\height}\faEnvelope\  \underline{[EMAIL]}} ~ 
+    \href{[LINKEDIN URL]}{\raisebox{-0.2\height}\faLinkedin\ \underline{[LINKEDIN]}}  ~
+    \href{[GITHUB URL]}{\raisebox{-0.2\height}\faGithub\ \underline{[GITHUB]}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+
+\section{Summary}
+
+    \small{[2--3 line professional summary describing your background, target role, core technical focus, and relevant strengths.]}
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {[COMPANY / ORGANIZATION NAME]}{[START DATE -- END DATE]}
+      {[JOB TITLE / ROLE]}{[LOCATION]}
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{[Achievement or responsibility with measurable impact.]}
+        \resumeItem{[Technical contribution, system, feature, or problem solved.]}
+        \resumeItem{[Scale, performance, users, or measurable result.]}
+        \resumeItem{[Automation, optimization, or engineering improvement.]}
+        \resumeItem{[Leadership, collaboration, architecture, or ownership.]}
+        \resumeItem{[Additional significant contribution or outcome.]}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+% Duplicate the above block from \resumeSubheading to \resumeItemListEnd for each additional experience entry.
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+        {\textbf{[PROJECT NAME]}
+         \hspace{4pt}\textbar\hspace{4pt}
+         \href{[LIVE DEMO URL]}{\underline{Live Demo}}
+         \hspace{4pt}\textbar\hspace{4pt}
+         \href{[GITHUB URL]}{\underline{GitHub}}}
+        {}
+        \resumeItemListStart
+            \vspace{1pt}
+            \resumeItem{[What the project does and the problem it solves.]}
+            \resumeItem{[Technical architecture, technologies, or major implementation.]}
+            \resumeItem{[Important feature, engineering decision, or technical challenge.]}
+            \resumeItem{[Measurable result, scale, performance, users, or impact.]}
+            \resumeItem{[Testing, deployment, optimization, or additional contribution.]}
+        \resumeItemListEnd
+        \vspace{-12pt}
+
+    \resumeProjectHeading
+        {\textbf{[PROJECT NAME]}
+         \hspace{4pt}\textbar\hspace{4pt}
+         \href{[LIVE DEMO URL]}{\underline{Live Demo}}
+         \hspace{4pt}\textbar\hspace{4pt}
+         \href{[GITHUB URL]}{\underline{GitHub}}}
+        {}
+        \resumeItemListStart
+            \vspace{1pt}
+            \resumeItem{[What the project does and the problem it solves.]}
+            \resumeItem{[Technical architecture, technologies, or major implementation.]}
+            \resumeItem{[Important feature, engineering decision, or technical challenge.]}
+            \resumeItem{[Measurable result, scale, performance, users, or impact.]}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-12pt}
+% Duplicate the above block from \resumeProjectHeading to \resumeItemListEnd for each additional project entry.
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Languages:} [Language 1, Language 2, Language 3, ...]
+        \\[2pt]
+        \textbf{AI / Machine Learning:} [Skill 1, Skill 2, Skill 3, ...]
+        \\[2pt]
+        \textbf{Frameworks / Libraries:} [Framework 1, Framework 2, Framework 3, ...]
+        \\[2pt]
+        \textbf{Databases:} [Database 1, Database 2, ...]
+        \\[2pt]
+        \textbf{Tools \& Cloud:} [Tool 1, Tool 2, Cloud Platform 1, ...]
+    }}
+ \end{itemize}
+ \vspace{-12pt}
+
+
+% ------RELEVANT COURSEWORK-------
+\section{Relevant Coursework}
+        \begin{multicols}{4}
+            \begin{itemize}[itemsep=-5pt, parsep=3pt]
+                \item\small Data Structures
+                \item Software Methodology
+                \item Algorithms Analysis
+                \item Database Management
+                \item Artificial Intelligence
+                \item Internet Technology
+                \item Systems Programming
+                \item Computer Architecture
+            \end{itemize}
+        \end{multicols}
+        \vspace*{2.0\multicolsep}
+% You can add more courses or modify the list as per your academic background.
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+\resumeItemListStart
+    \resumeItem{[Achievement, publication, competition, award, or recognition.]}
+
+    \resumeItem{[Hackathon, selection, presentation, or notable accomplishment.]}
+
+    \resumeItem{[Certification, program, academic achievement, or other relevant accomplishment.]}
+\resumeItemListEnd
+\vspace{-12pt}
+% Add more achievements by duplicating the \resumeItem for each additional entry.
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {[COLLEGE / UNIVERSITY NAME] \textbar\ [CGPA / GPA]}
+      {[START DATE -- END DATE]}
+      {[DEGREE / PROGRAM / MAJOR]}
+      {[CITY, COUNTRY]}
+\resumeSubHeadingListEnd
+
+\end{document}
+```
